@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "job-hunter": {
+        "type": "local",
+        "command": ["node", "dist/apps/job-hunter-mcp/src/index.js"],
+        "cwd": ".",
+        "environment": {
+          "DATABASE_URL": "{env:DATABASE_URL}"
+        },
+        "disabled": false
+      }
+    }
+  }
+}
